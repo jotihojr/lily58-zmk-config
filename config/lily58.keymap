@@ -23,6 +23,8 @@
 //#define OS_UNICODE_TRAIL &macro_release &kp RALT
 
 #define HOST_OS 2
+#include "zmk-helpers/unicode-chars/german.dtsi"
+
 #define CONFIG_WIRELESS
 #define LILY58_STANDARD_LABELS
 #include "zmk-helpers/key-labels/lily58.h"

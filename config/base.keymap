@@ -3,7 +3,6 @@
 #include <behaviors/num_word.dtsi> // Requires zmk-auto-layer module.
 #include <behaviors/unicode.dtsi> // Requires zmk-unicode module.
 #include <zmk-helpers/helper.h> // Requires zmk-helpers module.
-#include "zmk-helpers/unicode-chars/german.dtsi"
 // #include <dt-bindings/zmk/ext_power.h>
 #ifdef CONFIG_WIRELESS
   #include <dt-bindings/zmk/bt.h>
