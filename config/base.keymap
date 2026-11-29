@@ -33,10 +33,10 @@
 	// /delete-property/ split-peripheral-off-on-press;
 };
 
-// &uc {
-// 	default-mode = <UC_MODE_MACOS>;
-// 	macos-key = <RALT>;
-// };
+&uc {
+	default-mode = <UC_MODE_MACOS>;
+	//macos-key = <RALT>;
+};
 
 &sk {
   release-after-ms = <900>;
