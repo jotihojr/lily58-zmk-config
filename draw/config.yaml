@@ -40,9 +40,9 @@ parse_config:
     "&kp RG(LBKT)": $$mdi:history$$
     "&kp LG(RBKT)": $$mdi:update$$
 
-    "&kp LC(INS)": $$mdi:content-copy$$
-    "&kp LC(X)": $$mdi:content-cut$$
-    "&kp LS(INS)": $$mdi:content-paste$$
+    "&kp LG(X)": $$mdi:content-cut$$
+    "&kp LG(C)": $$mdi:content-copy$$
+    "&kp LG(V)": $$mdi:content-paste$$
 
     "&kp LG(LC(LEFT))": PDesk
     "&kp LG(LC(RIGHT))": NDesk
